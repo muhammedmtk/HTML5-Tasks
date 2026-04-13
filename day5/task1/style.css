@@ -1,0 +1,10 @@
+
+.border-dashed {
+    border-style: dashed !important;
+    border-width: 2px; 
+}
+
+
+.drop-zone {
+    background-color: #f8fbfe; 
+}

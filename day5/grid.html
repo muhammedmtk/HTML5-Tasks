@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    #mainwrapper{
+      width: 80vw;
+      height: 80vh;
+      border: 1px solid black;
+      margin: 50px auto;
+      padding: 10px;
+      display: grid;
+      gap: 10px 20px;
+      /* grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: repeat(5, 1fr); */
+      grid-template-areas: 
+      "header header header header header"
+      "nav nav nav nav nav"
+      "content ahmed extra one hamas"
+      "content ahmed extra two hamas"
+      "footer footer footer footer footer";
+    }
+
+    #mainwrapper > div{
+      border: 1px solid black;
+    }
+
+    #header{
+      /* grid-column: 1/5;
+      grid-row: 1/2; */
+      grid-area: header;
+    }
+
+    #mainnav{
+      /* grid-column: 1/5;
+      grid-row: 2/3; */
+      grid-area: nav;
+    }
+
+    #maincontent{
+      /* grid-column: 1/2;
+      grid-row: 3/5; */
+      grid-area: content;
+    }
+
+    #hamas{
+      /* grid-column: 4/5;
+      grid-row: 3/5; */
+      grid-area: hamas;
+    }
+
+    #ahmed{
+      /* grid-column: 2/3;
+      grid-row: 3/5; */
+      grid-area: ahmed;
+    }
+
+    #asideone{
+      /* grid-column: 3/4;
+      grid-row: 4/5; */
+      grid-area: one;
+    }
+
+    #asidetwo{
+      /* grid-column: 3/4;
+      grid-row: 3/4; */
+      grid-area: two;
+    }
+
+    #extra{
+      grid-area: extra;
+    }
+
+    #footer{
+      /* grid-column: 1/5;
+      grid-row: 5/6; */
+      grid-area: footer;
+    }
+  </style>
+</head>
+<body>
+  <section id="mainwrapper">
+    <div id="header">
+      <h1>Main Header</h1>
+    </div>
+    <div id="mainnav">
+      <p>Main Nav</p>
+    </div>
+    <div id="maincontent">
+      <p>Main Content</p>
+    </div>
+    <div id="asideone">
+      <p>Aside One</p>
+    </div>
+    <div id="asidetwo">
+      <p>Aside Two</p>
+    </div>
+    <div id="ahmed">
+      <p>Ahmed</p>
+    </div>
+    <div id="hamas">
+      <p>Hamas</p>
+    </div>
+
+    <div id="extra">
+      <p>Extra</p>
+    </div>
+    <div id="footer">
+      <p>Footer</p>
+    </div>
+  </section>
+</body>
+</html>

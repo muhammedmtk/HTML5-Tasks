@@ -1,0 +1,152 @@
+.parent
+{
+display: flex;
+flex-direction: column;
+}
+
+.part1
+{
+    
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+}
+.part1 ul
+{
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+    padding: 10px;
+    width: 100%;
+    border-bottom: 2px solid rgb(231, 79, 23);   
+}
+
+.part1 ul li {
+            flex: 1;                    
+            text-align: center;           
+            list-style: none;        
+        }
+
+        .part1 ul li a {
+            color: rgb(10, 10, 10);
+            text-decoration: none;
+            font-size: 18px;
+            display: block;             
+        }
+
+
+.part2
+{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: row;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;    
+    align-items: flex-start;   
+    gap: 40px;
+    padding: 40px 10%;
+    flex-wrap: wrap;
+}
+
+.part2 .one,.two
+{
+    width: 500px;
+    min-height: 300px;
+    border: 2px solid orange;
+    border-radius: 30px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;     
+}
+
+.part2 p
+{
+    text-align: center;
+    color: black;
+}
+
+.part2 button {
+            margin-top: auto;           
+            padding: 12px 30px;
+            background-color: #333;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            align-self: center;  
+            width:100% ;      
+        }
+
+
+.part3
+{
+    width: 100%;
+    background-color: rgb(4, 37, 82);
+    flex-wrap: wrap;
+    display: flex;
+    flex-direction: column;
+    padding-bottom:100px ;
+}
+
+.part3-1
+{
+    margin-top: 50px;
+}
+.part3 h1,p
+{
+
+text-align: center;
+color: white;
+}
+
+.part3 h1
+{
+    color: orangered;
+}
+.part3-2
+{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap:30px;
+    flex-wrap: wrap;
+}
+.part31, .part32, .part33, .part34 {
+    display: flex;            
+    flex-direction: column;
+    align-items: center;     
+    height: 400px;
+    background-color: white;
+    width: 17%;
+    min-width: 250px;         
+    border-radius: 5px;
+    padding: 20px;            
+    text-align: center;       
+}
+.part3-1-1
+{
+    margin-top:30px ;
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;  
+    justify-content: center;  
+    align-items: center;     
+    gap: 15px;
+
+}
+.part3-1-1-1
+{
+    height: 120px;
+    background-color: rgb(165, 33, 0);
+    border-radius: 50%;
+    width: 120px;
+}
+
+.part3 p
+{
+    color: rgb(68, 67, 67);
+    margin-top: 20px;
+}

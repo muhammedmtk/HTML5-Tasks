@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>HTML5 Audio Example</title>
+    </head>
+    <body>
+
+        <ul>
+    <li>
+        <h2>Song 1 - Overworld</h2>
+        <audio id="audio1" src="Super Mario Bros (NES) Music - Overworld Theme.mp3"></audio>
+        <button onclick="playSelected('audio1')">Play</button>
+    </li>
+
+    <li>
+        <h2>Song 2 - Underground</h2>
+        <audio id="audio2" src="honey-kisses-413841.mp3"></audio>
+        <button onclick="playSelected('audio2')">Play</button>
+    </li>
+
+    <li>
+        <h2>Song 3 - Underwater</h2>
+        <audio id="audio3" src="fresh-457883.mp3"></audio>
+        <button onclick="playSelected('audio3')">Play</button>
+    </li>
+
+    <li>
+        <h2>Song 4 - Castle</h2>
+        <audio id="audio4" src="for-p-453681.mp3"></audio>
+        <button onclick="playSelected('audio4')">Play</button>
+    </li>
+</ul>
+
+<br>
+        
+        <input type="range" id="timeRange" min="0" value="0" step="0.1">
+        <button onclick="pauseAudio()">pause</button>
+        <button onclick="stopAudio()">stop</button>
+        <script src="audio.js"></script>
+
+    </body>
+</html>
